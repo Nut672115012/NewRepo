@@ -1,0 +1,43 @@
+
+name: Feature Request
+description: Suggest a new feature
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: contact
+    attributes:
+      label: Contact Details
+      description: What is your name?
+      placeholder: your name
+    validations:
+      required: true
+
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Type of request
+      options:
+        - New Feature
+        - Feature Upgrade
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: What is the OS which you want to suggest?
+      description: Explain why you need this feature.
+      options:
+      - selection
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What are the details of your suggestion?
+      description: explain what do you want
+      placeholder: Features detail!
+    validations:
+      required: true
