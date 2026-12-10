@@ -23,13 +23,15 @@ body:
     validations:
       required: true
 
-  - type: textarea
+  - type: dropdown
     id: use_case
     attributes:
       label: What is the OS which you want to suggest?
       description: Explain why you need this feature.
       options:
-      - selection
+        - Windows
+        - macOS
+        - Linux
     validations:
       required: true
 
